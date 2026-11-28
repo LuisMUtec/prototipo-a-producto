@@ -27,7 +27,7 @@ nunca muestran el valor de tus llaves.
 Desde la carpeta de tu proyecto:
 
 ```bash
-git clone <URL-DE-ESTE-REPO> /tmp/prototipo-a-producto
+git clone https://github.com/LuisMUtec/prototipo-a-producto /tmp/prototipo-a-producto
 mkdir -p .claude/skills
 cp -r /tmp/prototipo-a-producto/skills/* .claude/skills/
 ```
